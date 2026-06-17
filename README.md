@@ -1,17 +1,9 @@
-# YuketangAutoPlayer（新版适配）
-
+# 雨课堂刷课脚本
 本脚本为适配新版雨课堂界面的自动刷课工具，改进自 [LetMeFly666/YuketangAutoPlayer](https://github.com/LetMeFly666/YuketangAutoPlayer)。
 
-> 前置步骤（ChromeDriver 下载与配置等）可参考原项目：https://github.com/LetMeFly666/YuketangAutoPlayer
+前置步骤详细教程可参考原项目
 
-## 改进内容
 
-- **适配新版雨课堂 UI**：支持 `www.yuketang.cn` 新版页面结构（`study-unit` / `leaf-flag` 等新选择器）
-- **配置文件化**：所有参数通过 `config.ini` 管理，无需修改代码
-- **自动创建配置模板**：首次运行自动生成 `config.ini` 并提示填写
-- **iframe 自动检测**：自动切换到包含学习内容的 iframe
-- **调试模式**：开启后输出页面结构信息，便于排查新版页面适配问题
-- **Cookie 失效检测**：自动检测 Cookie 是否过期，失效时提示扫码登录
 
 ## 使用方法
 
@@ -31,7 +23,7 @@ pip install selenium
 [Settings]
 headless = false          ; 是否无窗口运行，首次使用建议 false
 debug = true              ; 调试模式，首次运行建议 true
-course_url = https://www.yuketang.cn/v2/web/studentLog/你的课程ID
+course_url = 
 cookie = 你的sessionid值
 implicitly_wait = 10       ; 元素查找超时时间(秒)，一般不需要修改
 ```
@@ -58,9 +50,4 @@ python main.py
 - ChromeDriver 版本需与 Chrome 浏览器版本匹配
 
 ## 致谢
-
 - [LetMeFly666/YuketangAutoPlayer](https://github.com/LetMeFly666/YuketangAutoPlayer) — 原始项目
-
-## License
-
-MIT
