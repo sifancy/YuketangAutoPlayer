@@ -1,0 +1,13 @@
+# 配置文件（含个人 cookie）
+config.ini
+
+# ChromeDriver 二进制
+chromedriver.exe
+chromedriver-win64/
+
+# Claude 本地配置
+.claude/
+
+# Python
+__pycache__/
+*.pyc
